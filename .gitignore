@@ -1,0 +1,40 @@
+# Byte-compiled / Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Pytest & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Allure raw results & temporary reports (keep reports/example-allure-report/)
+allure-results/
+allure-report/
+reports/screenshots/*.png
+reports/logs/*.log
+!reports/example-allure-report/**
+
+# Playwright traces/videos
+test-results/
+playwright-report/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
